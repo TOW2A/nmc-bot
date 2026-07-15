@@ -1,7 +1,10 @@
 {
   "name": "koishi-plugin-nmc-bot",
-  "description": "一个用于获取NMC信息的机器人插件,提供了天气查询等功能。",
-  "version": "0.0.1",
+  "description": "获取来自NMC信息的机器人插件",
+  "version": "0.0.7",
+  "contributors": [
+    "TOW2A <towava@outlook.com>"
+  ],
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
@@ -9,14 +12,20 @@
     "dist"
   ],
   "license": "MIT",
-  "scripts": {},
   "keywords": [
     "chatbot",
     "koishi",
-    "plugin"
+    "plugin",
+    "nmc",
+    "bot"
   ],
-  "devDependencies": {},
   "peerDependencies": {
     "koishi": "^4.18.7"
+  },
+  "koishi": {
+    "description": {
+      "zh": "一个用于获取NMC信息的机器人插件,提供了天气查询等功能。"
+    },
+    "preview": true
   }
 }
